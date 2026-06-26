@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  /* 赛博朋克色板 */
+  --cp-bg-deep: #050810;
+  --cp-bg: #0a0e1a;
+  --cp-bg-elevated: rgba(8, 14, 28, 0.94);
+  --cp-panel-bg: rgba(10, 18, 36, 0.88);
+  --cp-panel-border: rgba(0, 245, 255, 0.22);
+  --cp-panel-glow: 0 0 24px rgba(0, 245, 255, 0.08);
+
+  --cp-neon-cyan: #00f5ff;
+  --cp-neon-pink: #ff0080;
+  --cp-neon-purple: #b026ff;
+  --cp-neon-yellow: #fcee0a;
+  --cp-neon-green: #39ff14;
+
+  --cp-text: #c8e6ff;
+  --cp-text-bright: #e8f4ff;
+  --cp-text-muted: #6b8299;
+  --cp-text-dim: #4a6178;
+
+  --cp-accent-gradient: linear-gradient(135deg, #00f5ff 0%, #b026ff 50%, #ff0080 100%);
+  --cp-accent-gradient-hover: linear-gradient(135deg, #33f7ff 0%, #c44dff 50%, #ff3399 100%);
+  --cp-progress-gradient: linear-gradient(90deg, #00f5ff, #b026ff, #ff0080);
+
+  --cp-input-bg: rgba(4, 12, 24, 0.85);
+  --cp-input-border: rgba(0, 245, 255, 0.28);
+  --cp-input-focus: rgba(0, 245, 255, 0.55);
+
+  --cp-danger: #ff3366;
+  --cp-danger-bg: rgba(255, 51, 102, 0.12);
+  --cp-success: #39ff14;
+  --cp-success-bg: rgba(57, 255, 20, 0.12);
+
+  --cp-font-display: "Orbitron", "Segoe UI", sans-serif;
+  --cp-font-body: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --cp-font-mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+
+  color: var(--cp-text);
+  background-color: var(--cp-bg-deep);
+  font-family: var(--cp-font-body);
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cp-bg-deep);
+  color: var(--cp-text);
+}
+
+#app {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(0, 245, 255, 0.35);
+  color: #fff;
+}
